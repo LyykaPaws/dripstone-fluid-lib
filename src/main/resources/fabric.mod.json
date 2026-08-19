@@ -5,7 +5,8 @@
   "name": "Dripstone Fluid Lib",
   "description": "Allows for modded fluids to interact with dripstone easily.",
   "authors": [
-    "Tropheus Jay"
+    "Tropheus Jay",
+    "LyykaPaws"
   ],
   "contact": {
     "sources": "https://github.com/TropheusJ/dripstone-fluid-lib"
@@ -20,8 +21,8 @@
   "depends": {
     "fabricloader": ">=0.12.5",
     "fabric": "*",
-    "minecraft": ">1.17.1",
-    "java": ">=17"
+    "minecraft": ">=26.2",
+    "java": ">=25"
   },
   "custom": {
     "modmenu": {
